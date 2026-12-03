@@ -1,7 +1,5 @@
 # X-Precision
-=========================================================
 X-Precision: Arbitrary-Precision Mathematics for HP Prime
-=========================================================
 
 X-Precision is a powerful arbitrary-precision computing environment,
 enabling full operation with arbitrary-precision floating-point numbers.
