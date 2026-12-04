@@ -97,7 +97,7 @@ X-Precision uses a specific list format to represent numbers:
     *   `{-1.1,1234,78,90123}` $\rightarrow -1234.000078090123$
 *   **Zero:** `{0}` or `{X, 0}`.
 
-**Maximum representable value:** $1E1000000$.
+**Maximum representable value:** $10^1000000$.
 
 ---
 
