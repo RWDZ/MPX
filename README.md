@@ -1,4 +1,4 @@
-# X-Precision: Arbitrary-Precision Mathematics for HP Prime
+# X-Precision: Arbitrary-Precision Mathematics for HP&nbsp;Prime
 
 [![Precision](https://img.shields.io/badge/Precision-Arbitrary-blue.svg)](#6-internal-number-representation-list-format)
 [![Platform](https://img.shields.io/badge/Platform-HP%20Prime-green.svg)](#)
