@@ -91,11 +91,12 @@ X-Precision uses a specific list format to represent numbers:
 `{exponent, mantissa}`
 
 *   **Positive number:** `{0, 123456, 789012}` $\rightarrow 123456.789012$
-*   **Negative number:** If the first element (exponent) is fractional.
     *   `{-3, 123456, 789012}` $\rightarrow 0.000000123456789012$
+*   **Negative number:** If the first element (exponent) is fractional.
+    *   `{-1.1,1234,78,90123}` $\rightarrow -1234.000078090123
 *   **Zero:** `{0}` or `{X, 0}`.
 
-**Maximum representable value:** $1E1,000,000$.
+**Maximum representable value:** $1E1000000$.
 
 ---
 
@@ -106,12 +107,13 @@ This demonstrates the incredible precision capability:
 ```javascript
 // In a Program (ProgA)
 xe_setp(7)
-xes("exp(pi * sqrt(163))")
+xet("exp(pi*sqrt(163))",6)
 // Result: "262537 412640 768743.999999 999999 250070 842973"
 ```
 
 ### 2. Using Variables and Loops
 ```javascript
 // Assigning and calculating in one string
-xes("x1=0; for(x2, 1, 3, x1=x1+x2); x1") // Result: "6"
+xes("x1=0; for(x2, 1, 3, x1=x1+x2); x1")
+// Result: "6"
 ```
