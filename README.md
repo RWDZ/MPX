@@ -90,7 +90,8 @@ If you are writing complex scripts, avoid string parsing and call the functions 
 X-Precision uses a specific list format to represent numbers:
 `{exponent, mantissa}`
 
-*   **Positive number:** `{0, 123456, 789012}` $\rightarrow 123456.789012$
+*   **Positive number:*
+    *   `{0, 123456, 789012}` $\rightarrow 123456.789012$
     *   `{-3, 123456, 789012}` $\rightarrow 0.000000123456789012$
 *   **Negative number:** If the first element (exponent) is fractional.
     *   `{-1.1,1234,78,90123}` $\rightarrow -1234.000078090123$
