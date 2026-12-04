@@ -34,8 +34,8 @@ The easiest way to use X-Precision is through the built-in expression interprete
 ```javascript
 xe_setp(10)
 xes("2 + 3 * 4")             // Result: "14"
-xes("sqrt(2)")               // Result: "1.4142135623974483..."
-xet("1234567 / 3", 3)        // Result: "411 522.333 333 333..."
+xes("sqrt(2)")               // Result: "1.414213562373095048801688724209698078569671875376948073176679"
+xet("1234567 / 7", 3)        // Result: "176 366.714 285 714 285 714 285 714 285 714 285 714 285 714 285 714 285 714 285"
 xev("sqrt(9)") * 2           // Result: 6 (scalar)
 ```
 
