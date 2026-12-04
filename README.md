@@ -2,7 +2,6 @@
 
 [![Precision](https://img.shields.io/badge/Precision-Arbitrary-blue.svg)](#6-internal-number-representation-list-format)
 [![Platform](https://img.shields.io/badge/Platform-HP%20Prime-green.svg)](#)
-[![License](https://img.shields.io/badge/License-MIT-orange.svg)](#)
 
 **X-Precision** is a powerful arbitrary-precision computing environment designed specifically for the HP Prime. It enables full mathematical operations with arbitrary-precision floating-point numbers, far exceeding the standard capabilities of the device.
 
